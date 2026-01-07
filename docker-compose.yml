@@ -1,0 +1,7 @@
+services:
+  pdf_processor:
+    build: ./app
+    container_name: pdf_processor
+    volumes:
+      - ./data:/data
+    command: python test_pdf_loader.py

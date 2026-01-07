@@ -1,0 +1,174 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.python-version
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Docker
+.dockerignore
+
+# Qdrant Vector Database Data
+# Ignore local Qdrant data (vectors, indexes, etc.)
+qdrant_data/
+*.qdrant
+
+# Model files (HuggingFace models will be downloaded at runtime)
+models/
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+
+# Test coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.hypothesis/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Data files (optional - uncomment if you don't want to commit PDFs)
+# data/pdf/*.pdf
+# data/*.pdf
+
+# Keep data directory structure but ignore large files
+# Uncomment if PDFs are too large
+# data/**/*.pdf
+
+# Ollama models (downloaded locally)
+# Uncomment if you don't want to track Ollama data
+# ollama_data/
+
+# Docker volumes (if mounted locally)
+# Uncomment if you have local volumes
+# volumes/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Compressed files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Image files (optional - uncomment if images are large)
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.svg
+
+# Documentation build
+docs/_build/
+site/
+
+# Local configuration
+config.local.json
+settings.local.json
+
+# IDE specific
+*.sublime-project
+*.sublime-workspace
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# Windows
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Project specific
+# Keep structure.md and PROJECT_OVERVIEW.md but ignore other docs if needed
+# Uncomment if you have large documentation files
+# docs/*.pdf
+

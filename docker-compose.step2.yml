@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  chunking:
+    build: ./app
+    container_name: step2_chunking
+    volumes:
+      - ./data:/data
+    command: python test_chunking.py

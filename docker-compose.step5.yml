@@ -1,0 +1,32 @@
+services:
+  ollama:
+    image: ollama/ollama
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+
+  rag:
+    build: ./app
+    container_name: step5_rag
+    depends_on:
+      - ollama
+      - qdrant
+    command: python test_rag.py
+
+  qdrant:
+    image: qdrant/qdrant:v1.16.2
+    container_name: qdrant
+    ports:
+      - "6333:6333"
+    volumes:
+      - ./qdrant_data:/qdrant/storage
+
+volumes:
+  ollama_data:
